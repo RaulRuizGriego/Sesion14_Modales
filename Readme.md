@@ -1,0 +1,1 @@
+Se implemento un sistema de modales para mostrar error al poner un elemento vacio
